@@ -1,0 +1,27 @@
+<div class="container mt-5">
+
+  <div *ngIf="!product">Loading product...</div>
+
+  <div class="product-card" *ngIf="product">
+
+    <div class="product-img">
+      <img [src]="product.image" width="100%">
+    </div>
+
+    <div class="product-info">
+
+      <h5>{{ product.name }}</h5>
+
+      <p>{{ product.category }}</p>
+
+      <h6>₹{{ product.price }}</h6>
+
+    </div>
+ <div class="text-center mt-3">
+        <button class="btn btn-success px-4" routerLink="/booking">
+          Book Now
+        </button>
+      </div>
+  </div>
+
+</div>

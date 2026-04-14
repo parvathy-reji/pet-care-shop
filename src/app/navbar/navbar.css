@@ -1,0 +1,74 @@
+/* Navbar background */
+
+.maxstore-navbar{
+background:#000;
+padding:14px 50px;
+box-shadow:0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* Brand */
+
+.brand-area{
+display:flex;
+align-items:center;
+font-size:22px;
+font-weight:700;
+color:white !important;
+text-decoration:none;
+letter-spacing:1px;
+}
+
+.brand-area img{
+height:38px;
+margin-right:10px;
+filter:grayscale(100%);
+}
+
+/* Nav links */
+
+.nav-links .nav-item{
+margin:0 12px;
+}
+
+.nav-style{
+color:white !important;
+font-size:16px;
+font-weight:500;
+position:relative;
+transition:0.3s;
+}
+
+/* Hover effect */
+
+.nav-style:hover{
+color:#ccc !important;
+}
+
+.nav-style::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0%;
+height:2px;
+background:white;
+transition:0.3s;
+}
+
+.nav-style:hover::after{
+width:100%;
+}
+
+/* Cart */
+
+.cart-area{
+color:white;
+font-size:22px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.cart-area:hover{
+transform:scale(1.15);
+color:#ccc;
+}

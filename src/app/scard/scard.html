@@ -1,0 +1,27 @@
+<div class="service-card">
+
+  <div class="card-content">
+
+    <!-- IMAGE -->
+    <div class="product-img">
+      <img [src]="service.image">
+    </div>
+
+    <!-- DETAILS -->
+    <div class="product-info">
+
+      <h4 class="title">{{ service.name }}</h4>
+
+      <p class="category">{{ service.category }}</p>
+
+      <p class="price">₹{{ service.price }}</p>
+
+ <button routerLink="/booking">
+  Book Now
+</button>
+
+    </div>
+
+  </div>
+
+</div>

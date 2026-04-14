@@ -1,0 +1,10 @@
+.book-btn {
+  background: transparent;
+  border: none;
+  color: #007bff;
+  padding: 0;
+}
+
+.book-btn:hover {
+  background-color: #f2f2f2;
+}
